@@ -1,0 +1,24 @@
+{
+  "name": "bot-wa",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp Baileys ringan, siap hosting panel Node.js (tanpa root) \u2014 downloader, converter, sticker, group tools",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "check": "find . -name '*.js' -not -path './node_modules/*' -exec node --check {} \\;"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "baileys": "^7.2.3",
+    "awesome-phonenumber": "^7.2.0",
+    "pino": "^9.4.0",
+    "qrcode-terminal": "^0.12.0",
+    "wa-sticker-formatter": "^4.4.4",
+    "youtube-dl-exec": "^3.1.20",
+    "@ffmpeg-installer/ffmpeg": "^1.1.0"
+  }
+}
